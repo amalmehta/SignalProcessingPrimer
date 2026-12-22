@@ -3,7 +3,6 @@
 ```
 signal_processing_primer/
 ├── README.md                         Overview: screenshots, course map, links
-├── signal_processing_primer.md       The original brief (with assumptions and changelog)
 ├── project.yml                       XcodeGen spec — the source of truth for the Xcode project
 ├── Signal Processing Primer.xcodeproj  Generated from project.yml (committed so it opens without XcodeGen)
 │
