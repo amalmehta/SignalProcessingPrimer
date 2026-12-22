@@ -23,4 +23,4 @@ flowchart LR
     C --> D["Images, video and film<br/>2-D filters · DCT/JPEG · frame rate and shutter · colour, gamma, white balance and gamuts"]
 ```
 
-**Links:** [Website](https://amalmehta.github.io/SignalProcessingPrimer/) · [Setup and use](docs/INSTRUCTIONS.md) · [System design](docs/SYSTEM-DESIGN.md) · [File structure](docs/FILE-STRUCTURE.md) · [Original brief](signal_processing_primer.md)
+**Links:** [Website](https://amalmehta.github.io/SignalProcessingPrimer/) · [Setup and use](docs/INSTRUCTIONS.md) · [System design](docs/SYSTEM-DESIGN.md) · [File structure](docs/FILE-STRUCTURE.md)
